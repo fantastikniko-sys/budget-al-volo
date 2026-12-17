@@ -1,0 +1,12 @@
+# Android / local build output
+build/
+app/build/
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+.gradle/
+.idea/
+*.iml
+.DS_Store

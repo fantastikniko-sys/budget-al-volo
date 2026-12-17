@@ -1,4 +1,9 @@
-# Budget al volo
+# Budget al volo — Android budget tracker from payment notifications
+
+**Privacy-first Android expense tracker / budget app using Google Wallet and Poste Italiane payment notifications.**
+
+Keywords: Android, Java, budget tracker, expense tracker, personal finance, Google Wallet, Google Pay, Poste Italiane, Postepay, NotificationListenerService, offline-first, privacy-first.
+
 
 **Il budget che si aggiorna dai pagamenti che fai già.**
 
@@ -77,6 +82,10 @@ L'app richiede l'accesso alle notifiche Android per elaborare le notifiche di pa
 - È un prototipo personale, provato principalmente su un telefono OPPO.
 - Non sostituisce l'app ufficiale della banca/Poste né l'estratto conto.
 
+## English summary
+
+Budget al volo is a privacy-first Android budget tracker prototype. It updates a personal budget from payment notifications already present on the phone: Google Wallet/Google Pay purchase notifications can be recorded automatically when they include amount and merchant, while generic Poste Italiane/Postepay movement notifications create a quick “to complete” item because they do not include the amount. Data stays on device, there is no bank connection, no card data and no Internet permission in the APK.
+
 ## Download
 
 Le build di prova sono pubblicate nelle **GitHub Releases** del repository.
@@ -103,9 +112,13 @@ Feedback particolarmente utili:
 4. Come distingueresti notifiche duplicate da pagamenti veri ravvicinati senza importo né esercente?
 5. Su quale dispositivo e con quali notifiche hai provato l'app?
 
+## Codice sorgente
+
+Il codice sorgente Android è in `app/src/main` (Java, AndroidManifest e risorse). La build di prova pubblicata nelle GitHub Releases è la v0.5; il sorgente nel repository include anche la diagnostica locale v0.6 usata per verificare che la notifica Poste generica non contiene importo/esercente nascosti negli extras Android.
+
+Per compilare serve Android SDK command line con build-tools 34.0.0 e platform android-34. Lo script `build.sh` usa `JAVA_HOME` e `ANDROID_HOME` se impostati, genera un keystore debug locale se manca e produce `build/BudgetAlVolo.apk`. Non committare mai keystore o APK firmati con chiavi personali.
+
 ## Licenza
 
-Licenza da definire.
-
-Finché non viene aggiunta una licenza esplicita al repository, non dare per scontato che codice, immagini o altri materiali possano essere riutilizzati o redistribuiti.
+MIT License. Vedi `LICENSE`.
  
